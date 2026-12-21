@@ -24,9 +24,6 @@ terraform {
 }
 
 provider "aws" {
-  access_key = local.aws_acess_key
-  secret_key = local.aws_secret_key
-  region = local.region
   
 }
 resource "aws_s3_bucket" "my_bucket" {
@@ -44,9 +41,6 @@ resource "aws_s3_bucket" "existing" {
 
 locals {
   content = "devops class"
-aws_acess_key = "AKIASNFYLHUHT5BGHQK2"
-aws_secret_key = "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"
-region = "eu-north-1"
 }
 resource "aws_instance" "srini_instance"{
   # Leave empty for now or add minimal attributes
